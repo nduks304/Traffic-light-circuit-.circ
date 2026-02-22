@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project source="logisim" version="2.7.1">
+  <circuit name="Lab1_Traffic_Light">
+    
+    <!-- 8086 Output Port Simulation -->
+    <comp lib="0" name="Pin">
+      <a name="facing" val="east"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Port4_Output"/>
+    </comp>
+
+    <!-- Traffic Light LEDs -->
+    <comp lib="0" name="LED">
+      <a name="label" val="Green_Light"/>
+    </comp>
+
+    <comp lib="0" name="LED">
+      <a name="label" val="Yellow_Light"/>
+    </comp>
+
+    <comp lib="0" name="LED">
+      <a name="label" val="Red_Light"/>
+    </comp>
+
+    <!-- Note: Connect bits of Port4_Output to LEDs accordingly -->
+    <!-- Bit 0 -> Green, Bit 1 -> Yellow, Bit 2 -> Red -->
+
+  </circuit>
+</project>
